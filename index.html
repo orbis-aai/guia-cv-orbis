@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORBIS | El CV Académico que te Posiciona</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        orbisBlue: '#303192',
+                        orbisBlueDark: '#22236a',
+                        orbisYellow: '#EDBE27',
+                        orbisYellowLight: '#fef9e7',
+                        softGray: '#94a3b8',
+                        lightGray: '#1e2071',
+                        borderGray: '#3f41a8'
+                    },
+                    fontFamily: {
+                        serif: ['"DM Serif Display"', 'serif'],
+                        sans: ['"Manrope"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            color: #FFFFFF;
+            background-color: #303192;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'DM Serif Display', serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-[#EDBE27] selection:text-[#303192]">
+
+    <header class="w-full py-6 px-6 md:px-16 border-b border-[#3f41a8]/60 bg-[#303192]/90 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex flex-col">
+                <span class="font-serif text-2xl tracking-wide text-white">ORBIS</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow flex items-center py-10 md:py-16 px-6 md:px-16">
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            
+            <!-- Column Izquierda: Textos y CTA centrado -->
+            <div class="lg:col-span-7 flex flex-col space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center justify-center lg:justify-start space-x-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#EDBE27]"></span>
+                    <span class="text-xs font-bold tracking-widest uppercase text-[#EDBE27]">Recurso Gratuito</span>
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif text-white leading-[1.15]">
+                    El CV Académico que te Posiciona
+                </h1>
+
+                <h2 class="text-xl sm:text-2xl font-normal text-white/90 leading-snug">
+                    Cómo convertir tu trayectoria en un perfil académico competitivo
+                </h2>
+
+                <p class="text-[#94a3b8] text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                    Una guía estratégica para aprender a presentar tu trayectoria, seleccionar la evidencia adecuada y construir un CV académico que comunique con claridad el valor de tu perfil.
+                </p>
+
+                <div class="pt-2 flex justify-center">
+                    <a href="#formulario-descarga" class="inline-flex items-center justify-center bg-[#EDBE27] hover:bg-[#dfb221] text-[#303192] font-bold text-sm tracking-wider uppercase px-8 py-4 rounded-xl shadow-lg shadow-black/20 transition-all duration-300 transform hover:-translate-y-0.5">
+                        Quiero la guía gratuita
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column Derecha: Mockup realista de la guía -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative w-full max-w-md">
+                    <!-- Efecto de brillo institucional -->
+                    <div class="absolute -inset-1 bg-gradient-to-tr from-[#EDBE27]/40 to-transparent rounded-2xl blur-xl opacity-70"></div>
+                    
+                    <!-- Laptop / Document Mockup Frame -->
+                    <div class="relative bg-[#22236a] rounded-2xl p-3 shadow-2xl border border-white/20">
+                        <div class="bg-[#303192] rounded-xl overflow-hidden shadow-inner aspect-[4/3] flex flex-col justify-between p-6 sm:p-8 relative border border-[#3f41a8]">
+                            <!-- Detalles decorativos estilo PDF / Portada editorial -->
+                            <div class="absolute top-0 right-0 w-32 h-32 bg-[#EDBE27]/10 rounded-bl-full z-0 pointer-events-none"></div>
+                            
+                            <div class="relative z-10">
+                                <div class="flex items-center justify-between mb-6">
+                                    <span class="text-[10px] tracking-widest uppercase font-bold text-[#303192] bg-[#EDBE27] px-2.5 py-1 rounded">Guía Gratuita</span>
+                                    <span class="text-[11px] font-semibold text-[#94a3b8]">PDF · 25 Págs.</span>
+                                </div>
+                                <h3 class="font-serif text-2xl sm:text-3xl text-white leading-tight mb-3">
+                                    El CV Académico que te Posiciona
+                                </h3>
+                                <p class="text-xs text-[#94a3b8] leading-relaxed max-w-[260px]">
+                                    Guía definitiva para investigadores, doctorandos y académicos que buscan trascender.
+                                </p>
+                            </div>
+
+                            <div class="relative z-10 pt-4 border-t border-[#3f41a8] flex items-center justify-between text-xs text-white">
+                            </div>
+                        </div>
+                        <div class="h-2 w-24 bg-white/20 mx-auto rounded-full mt-2"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="bg-[#22236a] py-16 px-6 md:px-16 border-y border-[#3f41a8]">
+        <div class="max-w-5xl mx-auto text-center space-y-12">
+            
+            <div class="max-w-3xl mx-auto space-y-3">
+                <h3 class="font-serif text-2xl sm:text-3xl lg:text-4xl text-white italic">
+                    "Tu CV no debería contar todo lo que has hecho."
+                </h3>
+                <p class="text-lg sm:text-xl font-normal text-[#94a3b8] leading-relaxed">
+                    Debería ayudarte a entender y comunicar por qué tu trayectoria tiene valor.
+                </p>
+            </div>
+
+            <!-- Tres pequeños elementos horizontales -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-4">
+                <div class="bg-[#303192] p-6 rounded-xl border border-[#3f41a8] shadow-sm text-left flex flex-col justify-between hover:border-[#EDBE27] transition-colors">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest text-[#EDBE27] uppercase block mb-2">01 / Trayectoria</span>
+                        <h4 class="font-serif text-lg text-white mb-2">Selección Estratégica</h4>
+                        <p class="text-sm text-[#94a3b8] leading-relaxed">Identifica qué experiencias realmente fortalecen tu perfil y descarta ruido innecesario.</p>
+                    </div>
+                </div>
+
+                <div class="bg-[#303192] p-6 rounded-xl border border-[#3f41a8] shadow-sm text-left flex flex-col justify-between hover:border-[#EDBE27] transition-colors">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest text-[#EDBE27] uppercase block mb-2">02 / Evidencia</span>
+                        <h4 class="font-serif text-lg text-white mb-2">Respaldo Riguroso</h4>
+                        <p class="text-sm text-[#94a3b8] leading-relaxed">Aprende a estructurar y respaldar de manera impecable todo lo que has construido.</p>
+                    </div>
+                </div>
+
+                <div class="bg-[#303192] p-6 rounded-xl border border-[#3f41a8] shadow-sm text-left flex flex-col justify-between hover:border-[#EDBE27] transition-colors">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest text-[#EDBE27] uppercase block mb-2">03 / Posicionamiento</span>
+                        <h4 class="font-serif text-lg text-white mb-2">Identidad Clara</h4>
+                        <p class="text-sm text-[#94a3b8] leading-relaxed">Organiza tu información para comunicar una identidad académica única y competitiva.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="formulario-descarga" class="py-20 px-6 md:px-16 bg-[#303192]">
+        <div class="max-w-xl mx-auto">
+            
+            <div class="bg-[#22236a] p-8 sm:p-10 rounded-2xl border border-[#3f41a8] shadow-2xl relative overflow-hidden">
+                <!-- Acento superior institucional -->
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#EDBE27] via-white to-[#EDBE27]"></div>
+
+                <div class="text-center space-y-3 mb-8">
+                    <h3 class="font-serif text-3xl text-white">Recibe la guía gratuitamente</h3>
+                    <p class="text-sm text-[#94a3b8]">Déjanos tus datos para acceder gratuitamente a la guía.</p>
+                </div>
+
+                <!-- Formulario conectado a Formspree -->
+                <form id="leadForm" action="https://formspree.io/f/xrpzyjop" method="POST" class="space-y-5">
+                    <input type="hidden" name="_subject" value="Nuevo registro — Guía El CV Académico que te Posiciona">
+                    <input type="hidden" name="recurso" value="El CV Académico que te Posiciona">
+
+                    <div>
+                        <label for="nombre" class="block text-xs font-semibold uppercase tracking-wider text-[#EDBE27] mb-2">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej. Dra. Elena Valdés" class="w-full px-4 py-3 rounded-xl border border-[#3f41a8] focus:outline-none focus:border-[#EDBE27] text-white placeholder-white/30 text-sm bg-[#303192]">
+                    </div>
+
+                    <div>
+                        <label for="correo" class="block text-xs font-semibold uppercase tracking-wider text-[#EDBE27] mb-2">Correo electrónico institucional o personal</label>
+                        <input type="email" id="correo" name="email" required placeholder="elena.valdes@universidad.edu" class="w-full px-4 py-3 rounded-xl border border-[#3f41a8] focus:outline-none focus:border-[#EDBE27] text-white placeholder-white/30 text-sm bg-[#303192]">
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="w-full bg-[#EDBE27] hover:bg-[#dfb221] text-[#303192] font-bold text-sm tracking-wider uppercase py-4 rounded-xl shadow-md transition-all duration-300">
+                        Recibir la guía
+                    </button>
+                    <p id="formError" class="hidden text-sm text-red-300 text-center" role="alert"></p>
+                </form>
+
+                <!-- Estado de éxito después de registrar el lead -->
+                <div id="successMessage" class="hidden text-center py-8 space-y-5">
+                    <div class="w-12 h-12 bg-[#EDBE27] text-[#303192] rounded-full flex items-center justify-center mx-auto text-xl font-bold shadow-md">✓</div>
+                    <div class="space-y-2">
+                        <h4 class="font-serif text-2xl text-white">¡Tu guía está lista!</h4>
+                        <p class="text-sm text-[#94a3b8] max-w-sm mx-auto">Gracias por registrarte. Ya puedes descargar gratuitamente <strong class="text-white">El CV Académico que te Posiciona</strong>.</p>
+                    </div>
+                    <a href="./Guia_merged_compressed.pdf" download="ORBIS_El_CV_Academico_que_te_Posiciona.pdf" class="inline-flex items-center justify-center w-full bg-[#EDBE27] hover:bg-[#dfb221] text-[#303192] font-bold text-sm tracking-wider uppercase py-4 px-6 rounded-xl shadow-md transition-all duration-300">
+                        Descargar la guía
+                    </a>
+                </div>
+
+                <div class="mt-8 pt-6 border-t border-[#3f41a8] text-center">
+                    <p class="text-xs text-[#94a3b8]">Recurso gratuito creado por ORBIS para su comunidad.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="py-8 px-6 text-center border-t border-[#3f41a8] bg-[#22236a]">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-[#94a3b8] space-y-3 sm:space-y-0">
+            <div>
+                © 2026 ORBIS. Todos los derechos reservados.
+            </div>
+            <div class="flex space-x-6">
+                <span>Excelencia en Investigación</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const leadForm = document.getElementById('leadForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMessage = document.getElementById('successMessage');
+        const formError = document.getElementById('formError');
+
+        leadForm.addEventListener('submit', async function (event) {
+            event.preventDefault();
+
+            formError.classList.add('hidden');
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Enviando recurso...';
+
+            try {
+                const response = await fetch(leadForm.action, {
+                    method: 'POST',
+                    body: new FormData(leadForm),
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    leadForm.classList.add('hidden');
+                    successMessage.classList.remove('hidden');
+                } else {
+                    const data = await response.json().catch(() => ({}));
+                    throw new Error(data?.errors?.[0]?.message || 'No pudimos completar el registro.');
+                }
+            } catch (error) {
+                formError.textContent = error.message || 'Ocurrió un error. Inténtalo nuevamente.';
+                formError.classList.remove('hidden');
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Recibir la guía';
+            }
+        });
+    </script>
+
+</body>
+</html>
